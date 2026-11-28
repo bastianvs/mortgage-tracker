@@ -994,5 +994,17 @@
       "national_30_year_fixed": 7.21,
       "national_15_year_fixed": 6.54
     }
+  },
+  {
+    "date": "2026-11-28",
+    "summary": {
+      "30_year_fixed": 6.936,
+      "15_year_fixed": 6.499,
+      "5_1_arm": 6.071,
+      "10_1_arm": 6.125,
+      "best_30yr_lender_rate": 6.49,
+      "national_30_year_fixed": 7.21,
+      "national_15_year_fixed": 6.54
+    }
   }
 ]
