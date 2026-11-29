@@ -998,11 +998,23 @@
   {
     "date": "2026-11-28",
     "summary": {
-      "30_year_fixed": 6.936,
-      "15_year_fixed": 6.499,
-      "5_1_arm": 6.071,
+      "30_year_fixed": 6.799,
+      "15_year_fixed": 6.405,
+      "5_1_arm": 6.042,
       "10_1_arm": 6.125,
-      "best_30yr_lender_rate": 6.49,
+      "best_30yr_lender_rate": 6.375,
+      "national_30_year_fixed": 7.21,
+      "national_15_year_fixed": 6.54
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "summary": {
+      "30_year_fixed": 6.881,
+      "15_year_fixed": 6.499,
+      "5_1_arm": 6.181,
+      "10_1_arm": 6.375,
+      "best_30yr_lender_rate": 6.375,
       "national_30_year_fixed": 7.21,
       "national_15_year_fixed": 6.54
     }
