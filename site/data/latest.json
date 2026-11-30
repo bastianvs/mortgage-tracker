@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T22:30:05.020545+00:00",
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T22:30:05.603356+00:00",
   "profile": {
     "currentRate": 5.87575,
     "loanType": "5/1 ARM",
@@ -14,8 +14,8 @@
       "fixed": [
         {
           "term": "30-Year Fixed",
-          "rate": 7.0,
-          "apr": 7.09
+          "rate": 7.125,
+          "apr": 7.217
         },
         {
           "term": "20-Year Fixed",
@@ -24,13 +24,13 @@
         },
         {
           "term": "15-Year Fixed",
-          "rate": 6.375,
-          "apr": 6.51
+          "rate": 6.5,
+          "apr": 6.637
         },
         {
           "term": "10-Year Fixed",
-          "rate": 6.125,
-          "apr": 6.309
+          "rate": 6.5,
+          "apr": 6.693
         },
         {
           "term": "30-Year Fixed",
@@ -60,26 +60,26 @@
       "url": "https://www.wellsfargo.com/mortgage/rates/",
       "fixed": [
         {
-          "term": "15-Year Fixed",
-          "rate": 6.5,
-          "apr": 6.7376
-        },
-        {
           "term": "30-Year Fixed",
           "rate": 6.5,
-          "apr": 6.7448
+          "apr": 6.7449
+        },
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.5,
+          "apr": 6.7581
         },
         {
           "term": "30-Year Fixed",
           "rate": 7.25,
-          "apr": 7.4011
+          "apr": 7.4012
         }
       ],
       "arm": [
         {
           "term": "7/6 ARM",
-          "rate": 6.625,
-          "apr": 6.7581
+          "rate": 6.875,
+          "apr": 6.9035
         }
       ]
     },
@@ -151,122 +151,34 @@
       "url": "https://www.bankofamerica.com/mortgage/refinance-rates/",
       "fixed": [
         {
-          "term": "15-Year Fixed",
-          "rate": 6.75,
-          "apr": 7.05
-        },
-        {
           "term": "15-Year Fixed Jumbo",
           "rate": 7.0,
-          "apr": 7.186
-        },
-        {
-          "term": "20-Year Fixed",
-          "rate": 7.375,
-          "apr": 7.601
-        },
-        {
-          "term": "30-Year Fixed",
-          "rate": 7.5,
-          "apr": 7.702
+          "apr": 7.199
         },
         {
           "term": "30-Year Fixed Jumbo",
-          "rate": 7.5,
-          "apr": 7.621
+          "rate": 7.625,
+          "apr": 7.715
         }
       ],
       "arm": [
         {
           "term": "5/1 ARM Jumbo",
-          "rate": 6.25,
-          "apr": 6.586
-        },
-        {
-          "term": "5/1 ARM",
-          "rate": 6.5,
-          "apr": 6.77
-        },
-        {
-          "term": "7/1 ARM",
-          "rate": 6.625,
-          "apr": 6.822
-        },
-        {
-          "term": "10/1 ARM",
-          "rate": 6.875,
-          "apr": 6.987
+          "rate": 6.375,
+          "apr": 6.624
         }
       ]
     },
     "chase": {
       "name": "Chase",
       "url": "https://www.chase.com/personal/mortgage/refinance-rates",
-      "fixed": [
-        {
-          "term": "15-Year Fixed",
-          "rate": 5.99,
-          "apr": 6.294
-        },
-        {
-          "term": "30-Year Fixed FHA",
-          "rate": 6.49,
-          "apr": 7.217
-        },
-        {
-          "term": "30-Year Fixed",
-          "rate": 6.625,
-          "apr": 6.799
-        },
-        {
-          "term": "30-Year Fixed Jumbo",
-          "rate": 6.625,
-          "apr": 6.839
-        }
-      ],
-      "arm": [
-        {
-          "term": "7/1 ARM Jumbo",
-          "rate": 6.125,
-          "apr": 6.573
-        }
-      ]
+      "fixed": [],
+      "arm": []
     },
     "citi": {
       "name": "Citi",
       "url": "https://www.citi.com/mortgage/refinance-rates",
-      "fixed": [
-        {
-          "term": "15-Year Fixed",
-          "rate": 6.25,
-          "apr": 6.453
-        },
-        {
-          "term": "30-Year Fixed FHA",
-          "rate": 6.375,
-          "apr": 7.029
-        },
-        {
-          "term": "30-Year Fixed VA",
-          "rate": 6.375,
-          "apr": 6.767
-        },
-        {
-          "term": "20-Year Fixed",
-          "rate": 6.625,
-          "apr": 6.757
-        },
-        {
-          "term": "30-Year Fixed Jumbo",
-          "rate": 6.625,
-          "apr": 6.735
-        },
-        {
-          "term": "30-Year Fixed",
-          "rate": 6.875,
-          "apr": 6.977
-        }
-      ],
+      "fixed": [],
       "arm": []
     },
     "pmms": {
@@ -280,32 +192,32 @@
     }
   },
   "summary": {
-    "30_year_fixed_avg": 6.881,
-    "30_year_fixed_best": 6.375,
-    "15_year_fixed_avg": 6.499,
+    "30_year_fixed_avg": 7.082,
+    "30_year_fixed_best": 6.49,
+    "15_year_fixed_avg": 6.589,
     "15_year_fixed_best": 5.875,
-    "5_1_arm_avg": 6.181,
+    "5_1_arm_avg": 6.125,
     "5_1_arm_best": 5.75,
     "7_1_arm_avg": 6.25,
     "7_1_arm_best": 5.875,
-    "10_1_arm_avg": 6.375,
+    "10_1_arm_avg": 6.125,
     "national_30_year_fixed": 7.21,
     "national_15_year_fixed": 6.54,
     "my_rate": 5.87575,
     "my_loan_type": "5/1 ARM",
     "institutions_count": 7,
-    "30_year_fixed": 6.881,
-    "15_year_fixed": 6.499,
-    "5_1_arm": 6.181,
+    "30_year_fixed": 7.082,
+    "15_year_fixed": 6.589,
+    "5_1_arm": 6.125,
     "7_1_arm": 6.25,
     "best_7_1_arm": 5.875,
-    "10_1_arm": 6.375,
-    "best_30yr_lender_rate": 6.375,
+    "10_1_arm": 6.125,
+    "best_30yr_lender_rate": 6.49,
     "vs_my_rate": {
-      "market_rate": 6.181,
+      "market_rate": 6.125,
       "my_rate": 5.87575,
-      "difference": 0.305,
-      "assessment": "\u2705 Your rate is BETTER than market"
+      "difference": 0.249,
+      "assessment": "\ud83d\udfe2 Your rate is slightly better than market"
     }
   },
   "errors": [
