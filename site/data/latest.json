@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "fetchedAt": "2026-12-01T22:30:05.046990+00:00",
+  "fetchedAt": "2026-12-01T22:30:33.729811+00:00",
   "profile": {
     "currentRate": 5.87575,
     "loanType": "5/1 ARM",
@@ -156,9 +156,19 @@
           "apr": 6.961
         },
         {
+          "term": "15-Year Fixed Jumbo",
+          "rate": 7.125,
+          "apr": 7.241
+        },
+        {
           "term": "20-Year Fixed",
           "rate": 7.375,
           "apr": 7.628
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 7.5,
+          "apr": 7.615
         },
         {
           "term": "30-Year Fixed",
@@ -167,6 +177,11 @@
         }
       ],
       "arm": [
+        {
+          "term": "5/1 ARM Jumbo",
+          "rate": 6.375,
+          "apr": 6.64
+        },
         {
           "term": "5/1 ARM",
           "rate": 6.625,
@@ -250,11 +265,11 @@
     }
   },
   "summary": {
-    "30_year_fixed_avg": 6.952,
+    "30_year_fixed_avg": 6.991,
     "30_year_fixed_best": 6.375,
-    "15_year_fixed_avg": 6.444,
+    "15_year_fixed_avg": 6.513,
     "15_year_fixed_best": 5.875,
-    "5_1_arm_avg": 6.234,
+    "5_1_arm_avg": 6.25,
     "5_1_arm_best": 5.75,
     "7_1_arm_avg": 6.325,
     "7_1_arm_best": 5.875,
@@ -264,17 +279,17 @@
     "my_rate": 5.87575,
     "my_loan_type": "5/1 ARM",
     "institutions_count": 7,
-    "30_year_fixed": 6.952,
-    "15_year_fixed": 6.444,
-    "5_1_arm": 6.234,
+    "30_year_fixed": 6.991,
+    "15_year_fixed": 6.513,
+    "5_1_arm": 6.25,
     "7_1_arm": 6.325,
     "best_7_1_arm": 5.875,
     "10_1_arm": 6.417,
     "best_30yr_lender_rate": 6.375,
     "vs_my_rate": {
-      "market_rate": 6.234,
+      "market_rate": 6.25,
       "my_rate": 5.87575,
-      "difference": 0.358,
+      "difference": 0.374,
       "assessment": "\u2705 Your rate is BETTER than market"
     }
   },
