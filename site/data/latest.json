@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "fetchedAt": "2026-12-02T22:30:04.508740+00:00",
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T22:30:06.423443+00:00",
   "profile": {
     "currentRate": 5.87575,
     "loanType": "5/1 ARM",
@@ -14,8 +14,8 @@
       "fixed": [
         {
           "term": "30-Year Fixed",
-          "rate": 7.125,
-          "apr": 7.217
+          "rate": 7.25,
+          "apr": 7.343
         },
         {
           "term": "20-Year Fixed",
@@ -29,8 +29,8 @@
         },
         {
           "term": "10-Year Fixed",
-          "rate": 6.5,
-          "apr": 6.693
+          "rate": 6.625,
+          "apr": 6.82
         },
         {
           "term": "30-Year Fixed",
@@ -98,14 +98,9 @@
           "apr": 6.395
         },
         {
-          "term": "30-Year Fixed FHA",
-          "rate": 6.75,
-          "apr": 7.481
-        },
-        {
           "term": "30-Year Fixed",
           "rate": 6.875,
-          "apr": 6.887
+          "apr": 6.875
         },
         {
           "term": "30-Year Fixed Jumbo",
@@ -149,25 +144,8 @@
     "bofa": {
       "name": "Bank of America",
       "url": "https://www.bankofamerica.com/mortgage/refinance-rates/",
-      "fixed": [
-        {
-          "term": "15-Year Fixed Jumbo",
-          "rate": 7.0,
-          "apr": 7.189
-        },
-        {
-          "term": "30-Year Fixed Jumbo",
-          "rate": 7.5,
-          "apr": 7.609
-        }
-      ],
-      "arm": [
-        {
-          "term": "5/1 ARM Jumbo",
-          "rate": 6.5,
-          "apr": 6.671
-        }
-      ]
+      "fixed": [],
+      "arm": []
     },
     "chase": {
       "name": "Chase",
@@ -175,30 +153,30 @@
       "fixed": [
         {
           "term": "15-Year Fixed",
-          "rate": 5.99,
-          "apr": 6.287
+          "rate": 5.875,
+          "apr": 6.213
         },
         {
           "term": "30-Year Fixed FHA",
-          "rate": 6.5,
-          "apr": 7.236
+          "rate": 6.49,
+          "apr": 7.224
         },
         {
           "term": "30-Year Fixed",
           "rate": 6.625,
-          "apr": 6.831
+          "apr": 6.813
         },
         {
           "term": "30-Year Fixed Jumbo",
           "rate": 6.625,
-          "apr": 6.837
+          "apr": 6.834
         }
       ],
       "arm": [
         {
           "term": "7/1 ARM Jumbo",
           "rate": 6.125,
-          "apr": 6.6
+          "apr": 6.586
         }
       ]
     },
@@ -213,37 +191,37 @@
       "url": "https://www.freddiemac.com/pmms/",
       "rates": {
         "30_year_fixed": 7.21,
-        "15_year_fixed": 6.54
+        "15_year_fixed": 6.5
       },
-      "as_of": "2026-11-25"
+      "as_of": "2026-12-03"
     }
   },
   "summary": {
-    "30_year_fixed_avg": 6.99,
-    "30_year_fixed_best": 6.5,
-    "15_year_fixed_avg": 6.546,
-    "15_year_fixed_best": 5.99,
-    "5_1_arm_avg": 6.232,
+    "30_year_fixed_avg": 6.974,
+    "30_year_fixed_best": 6.49,
+    "15_year_fixed_avg": 6.464,
+    "15_year_fixed_best": 5.875,
+    "5_1_arm_avg": 6.188,
     "5_1_arm_best": 5.875,
     "7_1_arm_avg": 6.312,
     "7_1_arm_best": 6.0,
     "10_1_arm_avg": 6.25,
     "national_30_year_fixed": 7.21,
-    "national_15_year_fixed": 6.54,
+    "national_15_year_fixed": 6.5,
     "my_rate": 5.87575,
     "my_loan_type": "5/1 ARM",
     "institutions_count": 7,
-    "30_year_fixed": 6.99,
-    "15_year_fixed": 6.546,
-    "5_1_arm": 6.232,
+    "30_year_fixed": 6.974,
+    "15_year_fixed": 6.464,
+    "5_1_arm": 6.188,
     "7_1_arm": 6.312,
     "best_7_1_arm": 6.0,
     "10_1_arm": 6.25,
-    "best_30yr_lender_rate": 6.5,
+    "best_30yr_lender_rate": 6.49,
     "vs_my_rate": {
-      "market_rate": 6.232,
+      "market_rate": 6.188,
       "my_rate": 5.87575,
-      "difference": 0.356,
+      "difference": 0.312,
       "assessment": "\u2705 Your rate is BETTER than market"
     }
   },
