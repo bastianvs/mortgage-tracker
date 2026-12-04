@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T22:30:06.423443+00:00",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T22:30:05.311327+00:00",
   "profile": {
     "currentRate": 5.87575,
     "loanType": "5/1 ARM",
@@ -14,23 +14,23 @@
       "fixed": [
         {
           "term": "30-Year Fixed",
-          "rate": 7.25,
-          "apr": 7.343
+          "rate": 7.125,
+          "apr": 7.217
         },
         {
           "term": "20-Year Fixed",
-          "rate": 6.875,
-          "apr": 6.99
+          "rate": 6.625,
+          "apr": 6.736
         },
         {
           "term": "15-Year Fixed",
-          "rate": 6.625,
-          "apr": 6.764
+          "rate": 6.375,
+          "apr": 6.51
         },
         {
           "term": "10-Year Fixed",
-          "rate": 6.625,
-          "apr": 6.82
+          "rate": 6.375,
+          "apr": 6.565
         },
         {
           "term": "30-Year Fixed",
@@ -67,19 +67,19 @@
         {
           "term": "30-Year Fixed",
           "rate": 6.625,
-          "apr": 6.8709
+          "apr": 6.8584
         },
         {
           "term": "30-Year Fixed",
           "rate": 7.25,
-          "apr": 7.4263
+          "apr": 7.4135
         }
       ],
       "arm": [
         {
           "term": "7/6 ARM",
           "rate": 7.0,
-          "apr": 6.9711
+          "apr": 6.9584
         }
       ]
     },
@@ -90,7 +90,7 @@
         {
           "term": "15-Year Fixed",
           "rate": 6.0,
-          "apr": 6.02
+          "apr": 6.0
         },
         {
           "term": "15-Year Fixed Jumbo",
@@ -153,30 +153,30 @@
       "fixed": [
         {
           "term": "15-Year Fixed",
-          "rate": 5.875,
-          "apr": 6.213
+          "rate": 5.99,
+          "apr": 6.284
         },
         {
           "term": "30-Year Fixed FHA",
           "rate": 6.49,
-          "apr": 7.224
+          "apr": 7.215
         },
         {
           "term": "30-Year Fixed",
           "rate": 6.625,
-          "apr": 6.813
+          "apr": 6.804
         },
         {
           "term": "30-Year Fixed Jumbo",
           "rate": 6.625,
-          "apr": 6.834
+          "apr": 6.823
         }
       ],
       "arm": [
         {
           "term": "7/1 ARM Jumbo",
           "rate": 6.125,
-          "apr": 6.586
+          "apr": 6.584
         }
       ]
     },
@@ -197,10 +197,10 @@
     }
   },
   "summary": {
-    "30_year_fixed_avg": 6.974,
+    "30_year_fixed_avg": 6.962,
     "30_year_fixed_best": 6.49,
-    "15_year_fixed_avg": 6.464,
-    "15_year_fixed_best": 5.875,
+    "15_year_fixed_avg": 6.445,
+    "15_year_fixed_best": 5.99,
     "5_1_arm_avg": 6.188,
     "5_1_arm_best": 5.875,
     "7_1_arm_avg": 6.312,
@@ -211,8 +211,8 @@
     "my_rate": 5.87575,
     "my_loan_type": "5/1 ARM",
     "institutions_count": 7,
-    "30_year_fixed": 6.974,
-    "15_year_fixed": 6.464,
+    "30_year_fixed": 6.962,
+    "15_year_fixed": 6.445,
     "5_1_arm": 6.188,
     "7_1_arm": 6.312,
     "best_7_1_arm": 6.0,
