@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T22:30:04.629336+00:00",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T22:30:04.413978+00:00",
   "profile": {
     "currentRate": 5.87575,
     "loanType": "5/1 ARM",
@@ -230,7 +230,23 @@
     "citi": {
       "name": "Citi",
       "url": "https://www.citi.com/mortgage/refinance-rates",
-      "fixed": [],
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.25,
+          "apr": 6.473
+        },
+        {
+          "term": "20-Year Fixed",
+          "rate": 6.625,
+          "apr": 6.757
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 6.75,
+          "apr": 6.86
+        }
+      ],
       "arm": []
     },
     "pmms": {
@@ -244,9 +260,9 @@
     }
   },
   "summary": {
-    "30_year_fixed_avg": 7.072,
+    "30_year_fixed_avg": 7.047,
     "30_year_fixed_best": 6.49,
-    "15_year_fixed_avg": 6.554,
+    "15_year_fixed_avg": 6.524,
     "15_year_fixed_best": 5.99,
     "5_1_arm_avg": 6.333,
     "5_1_arm_best": 5.875,
@@ -258,8 +274,8 @@
     "my_rate": 5.87575,
     "my_loan_type": "5/1 ARM",
     "institutions_count": 7,
-    "30_year_fixed": 7.072,
-    "15_year_fixed": 6.554,
+    "30_year_fixed": 7.047,
+    "15_year_fixed": 6.524,
     "5_1_arm": 6.333,
     "7_1_arm": 6.4,
     "best_7_1_arm": 6.0,
