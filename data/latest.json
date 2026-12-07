@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T22:30:04.532666+00:00",
+  "profile": {
+    "currentRate": 5.87575,
+    "loanType": "5/1 ARM",
+    "location": "Milpitas, CA 95035",
+    "propertyType": "Single-family detached"
+  },
+  "institutions": {
+    "patelco": {
+      "name": "PatelCo Credit Union",
+      "url": "https://www.patelco.org/credit-cards-and-loans/home-loans/mortgage",
+      "fixed": [
+        {
+          "term": "30-Year Fixed",
+          "rate": 7.125,
+          "apr": 7.217
+        },
+        {
+          "term": "20-Year Fixed",
+          "rate": 6.75,
+          "apr": 6.862
+        },
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.5,
+          "apr": 6.635
+        },
+        {
+          "term": "10-Year Fixed",
+          "rate": 6.5,
+          "apr": 6.691
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 7.5,
+          "apr": 7.592
+        },
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.875,
+          "apr": 7.01
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 7.625,
+          "apr": 7.71
+        },
+        {
+          "term": "15-Year Fixed",
+          "rate": 7.0,
+          "apr": 7.124
+        }
+      ],
+      "arm": []
+    },
+    "wellsfargo": {
+      "name": "Wells Fargo",
+      "url": "https://www.wellsfargo.com/mortgage/rates/",
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.5,
+          "apr": 6.7361
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 6.625,
+          "apr": 6.8459
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 7.25,
+          "apr": 7.3878
+        }
+      ],
+      "arm": [
+        {
+          "term": "7/6 ARM",
+          "rate": 6.875,
+          "apr": 6.9162
+        }
+      ]
+    },
+    "golden1": {
+      "name": "Golden 1 Credit Union",
+      "url": "https://www.golden1.com/credit-cards-loans/home-loans/rates",
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.0,
+          "apr": 6.0
+        },
+        {
+          "term": "15-Year Fixed Jumbo",
+          "rate": 6.375,
+          "apr": 6.395
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 6.875,
+          "apr": 6.875
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 6.875,
+          "apr": 6.887
+        }
+      ],
+      "arm": [
+        {
+          "term": "5/1 ARM",
+          "rate": 5.875,
+          "apr": 6.329
+        },
+        {
+          "term": "5/1 ARM Jumbo",
+          "rate": 6.0,
+          "apr": 6.378
+        },
+        {
+          "term": "7/1 ARM Jumbo",
+          "rate": 6.0,
+          "apr": 6.304
+        },
+        {
+          "term": "7/1 ARM",
+          "rate": 6.125,
+          "apr": 6.368
+        },
+        {
+          "term": "10/1 ARM",
+          "rate": 6.25,
+          "apr": 6.377
+        },
+        {
+          "term": "10/1 ARM Jumbo",
+          "rate": 6.25,
+          "apr": 6.377
+        }
+      ]
+    },
+    "bofa": {
+      "name": "Bank of America",
+      "url": "https://www.bankofamerica.com/mortgage/refinance-rates/",
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.75,
+          "apr": 7.045
+        },
+        {
+          "term": "15-Year Fixed Jumbo",
+          "rate": 7.125,
+          "apr": 7.237
+        },
+        {
+          "term": "20-Year Fixed",
+          "rate": 7.375,
+          "apr": 7.656
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 7.5,
+          "apr": 7.715
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 7.5,
+          "apr": 7.611
+        }
+      ],
+      "arm": [
+        {
+          "term": "5/1 ARM Jumbo",
+          "rate": 6.375,
+          "apr": 6.641
+        },
+        {
+          "term": "5/1 ARM",
+          "rate": 6.5,
+          "apr": 6.781
+        },
+        {
+          "term": "7/1 ARM",
+          "rate": 6.625,
+          "apr": 6.83
+        },
+        {
+          "term": "10/1 ARM",
+          "rate": 6.875,
+          "apr": 6.984
+        }
+      ]
+    },
+    "chase": {
+      "name": "Chase",
+      "url": "https://www.chase.com/personal/mortgage/refinance-rates",
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 5.875,
+          "apr": 6.208
+        },
+        {
+          "term": "30-Year Fixed FHA",
+          "rate": 6.375,
+          "apr": 7.127
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 6.5,
+          "apr": 6.714
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 6.625,
+          "apr": 6.813
+        }
+      ],
+      "arm": [
+        {
+          "term": "7/1 ARM Jumbo",
+          "rate": 6.125,
+          "apr": 6.575
+        }
+      ]
+    },
+    "citi": {
+      "name": "Citi",
+      "url": "https://www.citi.com/mortgage/refinance-rates",
+      "fixed": [
+        {
+          "term": "15-Year Fixed",
+          "rate": 6.25,
+          "apr": 6.473
+        },
+        {
+          "term": "30-Year Fixed Jumbo",
+          "rate": 6.75,
+          "apr": 6.848
+        },
+        {
+          "term": "30-Year Fixed",
+          "rate": 6.875,
+          "apr": 7.015
+        }
+      ],
+      "arm": []
+    },
+    "pmms": {
+      "name": "Freddie Mac PMMS",
+      "url": "https://www.freddiemac.com/pmms/",
+      "rates": {
+        "30_year_fixed": 7.21,
+        "15_year_fixed": 6.5
+      },
+      "as_of": "2026-12-03"
+    }
+  },
+  "summary": {
+    "30_year_fixed_avg": 7.0,
+    "30_year_fixed_best": 6.375,
+    "15_year_fixed_avg": 6.525,
+    "15_year_fixed_best": 5.875,
+    "5_1_arm_avg": 6.278,
+    "5_1_arm_best": 5.875,
+    "7_1_arm_avg": 6.35,
+    "7_1_arm_best": 6.0,
+    "10_1_arm_avg": 6.458,
+    "national_30_year_fixed": 7.21,
+    "national_15_year_fixed": 6.5,
+    "my_rate": 5.87575,
+    "my_loan_type": "5/1 ARM",
+    "institutions_count": 7,
+    "30_year_fixed": 7.0,
+    "15_year_fixed": 6.525,
+    "5_1_arm": 6.278,
+    "7_1_arm": 6.35,
+    "best_7_1_arm": 6.0,
+    "10_1_arm": 6.458,
+    "best_30yr_lender_rate": 6.375,
+    "vs_my_rate": {
+      "market_rate": 6.278,
+      "my_rate": 5.87575,
+      "difference": 0.402,
+      "assessment": "\u2705 Your rate is BETTER than market"
+    }
+  },
+  "errors": [
+    {
+      "source": "starone",
+      "error": "Client error '403 Forbidden' for url 'https://www.starone.org/rates/mortgage-rates'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    }
+  ]
+}
